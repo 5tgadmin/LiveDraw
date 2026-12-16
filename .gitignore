@@ -1,0 +1,42 @@
+# Environments and caches
+/.venv/
+/.uv-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+/dist/
+/build/
+*.egg-info/
+node_modules/
+
+# Runtime, browser and editor artifacts
+/.browser-test/
+/.nicegui/
+/assets/vendor/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local data, media and credentials
+/.local/
+/private/
+/captures/
+/recordings/
+/exports/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+*.mp4
+*.webm
+*.mov
+*.mkv
